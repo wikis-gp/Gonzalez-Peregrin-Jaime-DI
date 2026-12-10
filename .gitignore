@@ -20,3 +20,14 @@ nbproject/private/
 .idea/
 *.iml
 out/
+
+# Editor
+.vscode/
+
+# Sistema (Windows)
+Thumbs.db
+desktop.ini
+
+# Contexto local de Claude (no se sube)
+CLAUDE.md
+.claude/
